@@ -1,0 +1,7 @@
+course_code,course_name,course_type,credits,total_classes,attended_classes,current_score
+CS101,Data Structures,Theory,4,40,38,85
+CS102,Algorithms,Theory,4,38,28,78
+CS103,Database Systems,Theory,3,35,22,65
+CS104,Operating Systems,Theory,4,42,39,90
+CS151,Data Structures Lab,Lab,1,14,10,88
+CS152,Database Lab,Lab,1,12,7,72

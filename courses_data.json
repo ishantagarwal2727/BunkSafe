@@ -1,0 +1,37 @@
+[
+  {
+    "course_code": "MATH101",
+    "course_type": "Theory",
+    "credits": 4,
+    "attendance_pct": 85.0,
+    "grade_point": 9.0
+  },
+  {
+    "course_code": "PHYS201",
+    "course_type": "Lab",
+    "credits": 2,
+    "attendance_pct": 78.5,
+    "grade_point": 8.5
+  },
+  {
+    "course_code": "CS301",
+    "course_type": "Theory",
+    "credits": 3,
+    "attendance_pct": 92.0,
+    "grade_point": 9.5
+  },
+  {
+    "course_code": "CHEM102",
+    "course_type": "Lab",
+    "credits": 1,
+    "attendance_pct": 70.0,
+    "grade_point": 7.0
+  },
+  {
+    "course_code": "NEW101",
+    "course_type": "Theory",
+    "credits": 4.0,
+    "attendance_pct": 88.0,
+    "grade_point": 9.5
+  }
+]
